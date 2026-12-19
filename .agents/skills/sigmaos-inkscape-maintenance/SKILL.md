@@ -1,6 +1,6 @@
 ---
 name: sigmaos-inkscape-maintenance
-description: Maintain SigmaOS-inkscape (sigmaos): Inkscape vector editor launcher.
+description: "Maintain SigmaOS-inkscape (sigmaos): Inkscape vector editor launcher."
 ---
 
 # SigmaOS-inkscape Maintenance & Parity Skill
