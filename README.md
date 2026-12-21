@@ -7,6 +7,17 @@
 - **Tests:** `tests/` present
 - **Provides:** `inkscape_launcher`
 
+## CLI
+
+```
+sigmaos-inkscape — SigmaOS Inkscape vector editor launcher
+
+Usage: sigmaos-inkscape [app-args...]
+
+Candidates (first available wins): inkscape
+Set SIGMAOS_INKSCAPE_APPS="app1:app2" to override.
+```
+
 ## Next milestone
 
 desktop integration
