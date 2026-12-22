@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  inkscape_launcher
+- Provides:  `inkscape_launcher`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
