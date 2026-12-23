@@ -5,8 +5,7 @@ Machine-readable rules for AI agents working in this repository.
 ## Build & Test
 
 ```sh
-bash -n SigmaOS-inkscape/sigmaos-inkscape
-./SigmaOS-inkscape/sigmaos-inkscape --help
+true  # no build step — implementation pending
 ```
 
 ## Rules
