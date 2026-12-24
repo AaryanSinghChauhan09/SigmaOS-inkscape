@@ -1,6 +1,6 @@
 ---
 name: sigmaos-debian-mint-parity
-description: Debian trixie and Linux Mint parity rules for SigmaOS-inkscape (sigmaos, Rust).
+description: Debian trixie and Linux Mint parity rules for SigmaOS-inkscape (sigmaos, Shell).
 ---
 
 # SigmaOS-inkscape — Debian & Linux Mint Parity Skill
